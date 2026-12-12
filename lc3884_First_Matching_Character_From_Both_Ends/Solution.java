@@ -1,0 +1,14 @@
+package lc3884_First_Matching_Character_From_Both_Ends;
+
+// LeetCode 3884. First Matching Character From Both Ends
+class Solution {
+    public int firstMatchingIndex(String s) {
+        int n = s.length();
+        for (int i = 0; i < n; i++) {
+            if (s.charAt(i) == s.charAt(n - i - 1)) {
+                return i;
+            }
+        }
+        return -1;
+    }
+}
